@@ -49,3 +49,13 @@ Completed assignments:
      -Task 3 6p
 
 Total: 10p
+
+[My link to Flask ex](https://users.metropolia.fi/~albertpi/programming/js5_folder/)
+
+Completed assignments:
+     -Task 1 2p
+     -Task 2 3p
+     -Task 3 7p
+     -Task 4 2p
+
+Total: 14p
