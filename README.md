@@ -41,3 +41,11 @@ Completed assignments:
   -Task 12 4p
 
  Total: 10p
+
+[My link to Flask ex](https://users.metropolia.fi/~albertpi/programming/jsFlask/)
+
+Completed assignments:
+     -Task 1 4p
+     -Task 3 6p
+
+Total: 10p
