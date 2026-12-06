@@ -50,7 +50,7 @@ Completed assignments:
 
 Total: 10p
 
-[My link to Flask ex](https://users.metropolia.fi/~albertpi/programming/js5_folder/)
+[My link to js mod 5](https://users.metropolia.fi/~albertpi/programming/js5_folder/)
 
 Completed assignments:
      -Task 1 2p
